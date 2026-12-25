@@ -64,6 +64,9 @@ export default function Skills(){
                         <div className="d-flex align-items-center justify-content-center skillBox">
                             <img className="rounded-circle" src={getPublicUrl("/assests/img/svg/mysql_light.png")} height="inherit" width="30px" alt=""/><span className="h5  mb-0">MySQL</span>
                         </div>
+                        <div className="d-flex align-items-center justify-content-center skillBox">
+                            <img src={getPublicUrl("/assests/img/svg/java.svg")} height="25px" width="26px" alt=""/><span className="h5  mb-0">Java</span>
+                        </div>
                     </div>
                     </div>
                 </div>
@@ -89,10 +92,6 @@ export default function Skills(){
                             <img src={getPublicUrl("/assests/img/svg/c.svg")} height="25px" width="26px" alt=""/><span className="h5  mb-0">C</span>
                         </div>
                         <div className="d-flex align-items-center justify-content-center skillBox">
-                            <img src={getPublicUrl("/assests/img/svg/java.svg")} height="25px" width="26px" alt=""/><span className="h5  mb-0">Java</span>
-                        </div>
-                        
-                        <div className="d-flex align-items-center justify-content-center skillBox">
                             <img src={getPublicUrl("/assests/img/svg/postman.svg")} height="26px" width="30px" alt=""/><span className="h5  mb-0">Postman</span>
                         </div>
                         <div className="d-flex align-items-center justify-content-center skillBox">
@@ -103,6 +102,15 @@ export default function Skills(){
                         </div>
                         <div className="d-flex align-items-center justify-content-center skillBox">
                             <img src={getPublicUrl("/assests/img/svg/Canva_icon_2021.svg")} height="inherit" width="30px" alt=""/><span className="h5  mb-0">Canva</span>
+                        </div>
+                        <div className="d-flex align-items-center justify-content-center skillBox">
+                            <img src={getPublicUrl("/assests/img/svg/mercurial.svg")} height="26px" width="30px" alt=""/><span className="h5  mb-0">Mercurial (hg)</span>
+                        </div>
+                        <div className="d-flex align-items-center justify-content-center skillBox">
+                            <img src={getPublicUrl("/assests/img/svg/deluge-logo.png")} height="26px" width="30px" alt=""/><span className="h5  mb-0">Deluge</span>
+                        </div>
+                        <div className="d-flex align-items-center justify-content-center skillBox">
+                            <img src={getPublicUrl("/assests/img/svg/Intellij-logo.jpeg")} height="26px" width="26px" alt=""/><span className="h5  mb-0">IntelliJ IDEA</span>
                         </div>
                     </div>
                     </div>

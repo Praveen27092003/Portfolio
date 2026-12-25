@@ -9,9 +9,9 @@ export default function Doing(){
                 <div className="col-xl-2 col-0"></div>
                 <div className="col-xl-8 col-12 ">
                     <div className="whatImdoingBox bg_violet">
-                        <p className="whatImdoing p-xl-5 p-3 mb-0 fw-light">Turning ideas into <span className="main_color">interactive</span> and <span className="main_color">user-friendly</span>  digital experiences.
-                            Let's collaborate to elevate your web presence and engage your audience with 
-                            <span className="main_color"> cutting-edge design</span> and <span className="main_color">functionality</span>.</p>
+                                                <p className="whatImdoing p-xl-5 p-3 mb-0 fw-light">Turning ideas into <span className="main_color">interactive</span> and <span className="main_color">user-friendly</span> software that solves real problems.
+                            I write <span className="main_color">clean</span>, <span className="main_color">maintainable</span> code and design <span className="main_color">scalable</span> systems with <span className="main_color">strong performance</span>.
+                            Currently building <span className="main_color">high-performance</span> features for an <span className="main_color">ITSM</span> product.</p>
                     </div>
                 </div>
                 <div className="col-xl-2 col-0"></div>
