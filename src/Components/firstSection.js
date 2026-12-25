@@ -33,18 +33,19 @@ export default function FirstSection() {
                                 <h1 className=" myName text-xl-start text-center fw-bolder"> Praveen</h1>
                                 <p className="frontEndDeveloper text-xl-start text-center fw-bold">I'm a
                                     <Typewriter  options={{
-                                        strings: ['Front-end Developer', 'Programmer', 'Full Stack Developer'],
+                                        strings: ['Software Developer', 'Programmer', 'Full Stack Developer'],
                                         autoStart: true,
                                         loop: true,
                                         
                             
                                     }} />
                                 </p>
-                                <p className="developerTagline text-xl-start text-center">Passionate Web Developer based in <br /> Kumbakonam, India.</p>
+                                <p className="developerTagline text-xl-start text-center">Passionate Software Developer based in <br /> Kumbakonam, India.</p>
+                                <p className="text-xl-start text-center" style={{ fontSize: '1.1rem' }}>Software Engineer at <span className="main_color">Zoho Corporation</span>, working on <span className="main_color">ManageEngine's ServiceDesk Plus</span> product, building and enhancing scalable, maintainable, and high-performance <span className="main_color">ITSM</span> solutions.</p>
                             </div>
-                            <div className="container">
+                            <div className="ps-xl-2 ps-0">
                                 <div className="row px-xl-0 px-md-5 px-sm-4 px-0 mx-xl-0 mx-md-5 mx-sm-4 mx-0">
-                                    <div className="col-xl-2 col-12 fw-bold contact text-xl-start h3 text-center d-flex align-items-center">Contact</div>
+                                    <div className="col-xl-2 col-12 ps-xl-0 fw-bold contact text-xl-start h3 text-center d-flex align-items-center">Contact</div>
                                     <div className="col-xl-5 col-12 pe-xl-4 ps-xl-0  px-4 contactInfo">
                                         <div className="contactbox hvr-buzz-out">
                                             <a  href="https://mail.google.com/mail/u/0/#inbox?compose=DmwnWsdHGvdcLVbVPQjbpWtVQNjdZGqFQwFVWXCXlQprKWtVCCqCpVbLRSDcHmdgbJpbcTZnjDCl" target="_blank"><img className="img-fluid p-2" src={getPublicUrl("/assests/img/svg/gmail_icon_new.svg")} title="Gmail" alt="" /></a> 
