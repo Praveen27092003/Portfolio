@@ -1,19 +1,20 @@
 {
   "files": {
     "main.css": "/Portfolio/static/css/main.05c2e34f.css",
-    "main.js": "/Portfolio/static/js/main.538b9956.js",
+    "main.js": "/Portfolio/static/js/main.4deed6bc.js",
     "static/media/restaurant_md.png": "/Portfolio/static/media/restaurant_md.5afdd2919703fbb9bb9d.png",
     "static/media/presento_md.png": "/Portfolio/static/media/presento_md.b7163d900e6bd494210b.png",
     "static/media/arsha_md.png": "/Portfolio/static/media/arsha_md.af6c67c7acd4794c988a.png",
     "static/media/ninjaWebsite_md.png": "/Portfolio/static/media/ninjaWebsite_md.f7368978390979d2cc6f.png",
     "static/media/heroImage_md.png": "/Portfolio/static/media/heroImage_md.147140a3f3e7ba033193.png",
     "static/media/PraveenBaskar.pdf": "/Portfolio/static/media/PraveenBaskar.70f57196e534095fb5d8.pdf",
+    "static/media/Zoho-logo.png": "/Portfolio/static/media/Zoho-logo.db4f273132851f0e004c.png",
     "index.html": "/Portfolio/index.html",
     "main.05c2e34f.css.map": "/Portfolio/static/css/main.05c2e34f.css.map",
-    "main.538b9956.js.map": "/Portfolio/static/js/main.538b9956.js.map"
+    "main.4deed6bc.js.map": "/Portfolio/static/js/main.4deed6bc.js.map"
   },
   "entrypoints": [
     "static/css/main.05c2e34f.css",
-    "static/js/main.538b9956.js"
+    "static/js/main.4deed6bc.js"
   ]
 }
